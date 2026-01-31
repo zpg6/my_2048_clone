@@ -157,12 +157,14 @@ struct ContentView: View {
     
     func slideRowLeft(_ row: [Int]) -> [Int] {
         var newRow = row.filter { $0 != 0 }
-        for i in 0..<(newRow.count - 1) {
+        var i = 0
+        while i < newRow.count - 1 {
             if newRow[i] == newRow[i + 1] {
                 newRow[i] *= 2
                 score += newRow[i]
                 newRow.remove(at: i + 1)
             }
+            i += 1
         }
         while newRow.count < 4 {
             newRow.append(0)
