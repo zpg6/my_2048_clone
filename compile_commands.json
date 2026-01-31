@@ -1,0 +1,40 @@
+[
+  {
+    "directory": "/Users/zacharygrimaldi/Projects/my_2048_clone",
+    "file": "/Users/zacharygrimaldi/Projects/my_2048_clone/my_2048_clone/ContentView.swift",
+    "arguments": [
+      "swiftc",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk",
+      "-target",
+      "arm64-apple-ios17.0-simulator",
+      "-swift-version",
+      "5.0",
+      "-module-name",
+      "my_2048_clone",
+      "-F",
+      "/Users/zacharygrimaldi/Library/Developer/Xcode/DerivedData/my_2048_clone-aadptewkxdkgirbrsprdaamtmijf/Build/Products/Debug-iphonesimulator",
+      "/Users/zacharygrimaldi/Projects/my_2048_clone/my_2048_clone/ContentView.swift",
+      "/Users/zacharygrimaldi/Projects/my_2048_clone/my_2048_clone/my_2048_cloneApp.swift"
+    ]
+  },
+  {
+    "directory": "/Users/zacharygrimaldi/Projects/my_2048_clone",
+    "file": "/Users/zacharygrimaldi/Projects/my_2048_clone/my_2048_clone/my_2048_cloneApp.swift",
+    "arguments": [
+      "swiftc",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk",
+      "-target",
+      "arm64-apple-ios17.0-simulator",
+      "-swift-version",
+      "5.0",
+      "-module-name",
+      "my_2048_clone",
+      "-F",
+      "/Users/zacharygrimaldi/Library/Developer/Xcode/DerivedData/my_2048_clone-aadptewkxdkgirbrsprdaamtmijf/Build/Products/Debug-iphonesimulator",
+      "/Users/zacharygrimaldi/Projects/my_2048_clone/my_2048_clone/ContentView.swift",
+      "/Users/zacharygrimaldi/Projects/my_2048_clone/my_2048_clone/my_2048_cloneApp.swift"
+    ]
+  }
+]
